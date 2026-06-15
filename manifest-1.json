@@ -1,0 +1,25 @@
+{
+  "name": "問題解決アプリ",
+  "short_name": "問題解決",
+  "description": "工作機械のトラブル・解決策を管理する単語帳アプリ",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#F5F7FF",
+  "theme_color": "#3B5BDB",
+  "orientation": "portrait",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
