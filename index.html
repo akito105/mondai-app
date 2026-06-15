@@ -622,6 +622,12 @@
     }
     .toast.show { opacity: 1; }
   </style>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#3B5BDB">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="問題解決アプリ">
 </head>
 <body>
 <div id="app"></div>
@@ -2387,6 +2393,18 @@ document.addEventListener('input', function(e) {
   document.addEventListener('touchcancel', function() { reset(); }, {passive:true});
 })();
 
+</script>
+<script>
+// ===== SERVICE WORKER 登録 =====
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('/sw.js').then(function(reg) {
+      console.log('SW登録成功:', reg.scope);
+    }).catch(function(err) {
+      console.log('SW登録失敗:', err);
+    });
+  });
+}
 </script>
 </body>
 </html>
